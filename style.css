@@ -1,0 +1,168 @@
+/* ==========================================================================
+   DISEÑO PREMIUM / EXECUTIVE DASHBOARD (Estilo Pro de Alta Gama)
+   ========================================================================== */
+
+/* Importación de fuente premium desde el sistema */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: SF Pro Display, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    letter-spacing: -0.01em;
+}
+
+/* Fondo oscuro, profundo e inmersivo */
+body {
+    background-color: #0b0f19; /* Negro azulado profundo espacial */
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.05) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(37, 99, 235, 0.03) 0px, transparent 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Contenedor Monolítico de Alta Estética */
+.form-container {
+    background: rgba(17, 24, 39, 0.7); /* Efecto cristal translúcido oscuro */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.07); /* Borde ultra fino */
+    box-shadow: 
+        0 4px 30px rgba(0, 0, 0, 0.4),
+        0 1px 3px rgba(255, 255, 255, 0.05) inset;
+}
+
+/* Título minimalista de alta gama */
+h2 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: left; /* Alineación lateral, más moderna que la centrada */
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+}
+
+/* Subtítulo técnico sutil (Inyección de diseño pro) */
+.form-container::before {
+    content: "MÓDULO DE CAPTURA RELACIONAL (SQL)";
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    color: #10b981; /* Verde esmeralda tech */
+    letter-spacing: 0.15em;
+    margin-bottom: 6px;
+}
+
+form {
+    margin-top: 25px;
+}
+
+/* Espaciados limpios */
+.input-group {
+    margin-bottom: 22px;
+}
+
+.inline-group {
+    display: flex;
+    gap: 16px;
+}
+
+.inline-group .input-group {
+    flex: 1;
+}
+
+/* Etiquetas minimalistas y sofisticadas */
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #9ca3af; /* Gris claro apagado */
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Campos de entrada estilo Neo-Dark */
+.input-group input, 
+.input-group select {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: rgba(31, 41, 55, 0.5); /* Gris oscuro pulido */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    font-size: 14px;
+    color: #f3f4f6;
+    outline: none;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Opciones del select en modo oscuro */
+.input-group select option {
+    background-color: #111827;
+    color: #f3f4f6;
+}
+
+/* Enfoque tecnológico de precisión */
+.input-group input:focus, 
+.input-group select:focus {
+    border-color: #10b981; /* Foco esmeralda */
+    background-color: #1f2937;
+    box-shadow: 0 0 0 1px #10b981;
+}
+
+/* Botón con micro-degradado Premium */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px); /* Micro-interacción pro */
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Alertas integradas estéticamente */
+#responseMessage {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    backdrop-filter: blur(4px);
+}
+
+.success { 
+    background-color: rgba(16, 185, 129, 0.1); 
+    color: #34d399; 
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.error { 
+    background-color: rgba(239, 68, 68, 0.1); 
+    color: #f87171; 
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.hidden { 
+    display: none; 
+}
